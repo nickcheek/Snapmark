@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Snapmark</string>
+    <key>CFBundleDisplayName</key><string>Snapmark</string>
+    <key>CFBundleIdentifier</key><string>local.nicholascheek.snapmark</string>
+    <key>CFBundleExecutable</key><string>Snapmark</string>
+    <key>CFBundleIconFile</key><string>Snapmark</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0.0</string>
+    <key>CFBundleVersion</key><string>2</string>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSScreenCaptureUsageDescription</key><string>Snapmark captures screenshots so you can mark them up and export them.</string>
+</dict>
+</plist>
